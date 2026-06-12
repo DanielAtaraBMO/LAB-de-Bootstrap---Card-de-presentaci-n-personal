@@ -1,0 +1,28 @@
+.centrar{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+.card{
+    font-family: 'Ubuntu', sans-serif;   
+    padding-top: 100px;
+}
+.btn_email{
+    background-color: #F5F1EB;
+    color: #1E2A44;
+    border: 2px solid #181A18;
+    border-radius: 10px;
+    font-family: 'Ubuntu', sans-serif;
+    padding: 10px 20px;
+    margin-right: 8px;
+}
+
+.btn_portafolio{
+    background-color: #F5F1EB;
+    color: #1E2A44;
+    border: 2px solid #181A18;
+    border-radius: 10px;
+    font-family: 'Ubuntu', sans-serif;
+    padding: 10px 20px;
+    margin-right: 8px;
+}
